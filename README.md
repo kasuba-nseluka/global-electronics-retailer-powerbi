@@ -2,6 +2,12 @@
 
 ![Dashboard Preview](dashboard_preview.png)
 
+### Interactive Cross-Filtering (Computers)
+![Computers Filtered View](dashboard_filtered.png)
+
+### Star Schema Data Model
+![Star Schema](star_schema.png)
+
 ## Project Overview
 An interactive executive dashboard built in **Power BI Desktop** analyzing multi-year sales, profitability, product category performance, and geographic revenue distribution for a global electronics retailer (2016–2021).
 
